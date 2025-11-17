@@ -1,0 +1,9 @@
+streamlit
+requests
+openai
+transformers
+torch
+accelerate
+vllm
+python-dotenv
+Pillow
